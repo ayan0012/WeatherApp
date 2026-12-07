@@ -1,0 +1,10 @@
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\App.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\controller\WeatherController.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\model\CurrentWeather.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\model\DailyForecast.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\model\Location.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\model\WeatherReport.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\service\OpenMeteoWeatherService.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\service\WeatherException.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\service\WeatherService.java
+D:\CodingProject\WeatherApp\src\main\java\com\weatherapp\util\WeatherCodeMapper.java

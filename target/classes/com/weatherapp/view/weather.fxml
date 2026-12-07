@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="12" prefWidth="420" prefHeight="560" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.weatherapp.controller.WeatherController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <HBox spacing="8">
+        <TextField fx:id="cityField" promptText="Enter city (e.g. Chittagong)" HBox.hgrow="ALWAYS"/>
+        <Button fx:id="searchButton" text="Search" onAction="#onSearch" defaultButton="true"/>
+        <ProgressIndicator fx:id="loadingIndicator" prefWidth="24" prefHeight="24"/>
+    </HBox>
+
+    <Label fx:id="statusLabel" style="-fx-text-fill: #c0392b;" wrapText="true"/>
+
+    <Label fx:id="locationLabel" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <Label fx:id="temperatureLabel" style="-fx-font-size: 48px;"/>
+    <Label fx:id="descriptionLabel" style="-fx-font-size: 16px;"/>
+    <Label fx:id="feelsLikeLabel"/>
+    <Label fx:id="humidityLabel"/>
+    <Label fx:id="windLabel"/>
+
+    <Label text="5-day forecast" style="-fx-font-weight: bold;"/>
+    <ListView fx:id="forecastList" prefHeight="180"/>
+</VBox>

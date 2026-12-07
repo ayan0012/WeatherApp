@@ -1,0 +1,11 @@
+com\weatherapp\controller\WeatherController.class
+com\weatherapp\model\CurrentWeather.class
+com\weatherapp\App.class
+com\weatherapp\controller\WeatherController$1.class
+com\weatherapp\model\DailyForecast.class
+com\weatherapp\service\OpenMeteoWeatherService.class
+com\weatherapp\service\WeatherService.class
+com\weatherapp\model\WeatherReport.class
+com\weatherapp\util\WeatherCodeMapper.class
+com\weatherapp\model\Location.class
+com\weatherapp\service\WeatherException.class
